@@ -1,0 +1,6 @@
+baseURL = 'https://jthmath.github.io/'
+languageCode = 'zh-cn'
+title = '风华黑板报'
+theme = 'ananke'
+
+sectionPagesMenu = 'main'
